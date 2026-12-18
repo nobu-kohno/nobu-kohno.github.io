@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>河野信之 KOHNO NOBUYUKI</title>
+<meta name="description" content="“らしさ”と“可能性”を育む。こころ・身体・組織の健康サポート。河野信之 KOHNO NOBUYUKIの活動フィールド（WORK・LIFE）を紹介する個人サイトです。">
+<style>
+:root{
+  --bg:#fbf8f2; --paper:#ffffff; --ink:#2f2a25; --sub:#6b6259;
+  --sea:#1f7a8c; --sea-soft:#e3f1f3; --sun:#e8833a; --sun-soft:#fcefe3;
+  --line:#e8e1d6; --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;
+  line-height:1.9;font-size:16px;letter-spacing:.02em}
+a{color:var(--sea)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(251,248,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+.logo{font-weight:700;text-decoration:none;color:var(--ink);font-size:18px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-size:14px;padding:6px 10px;border-radius:999px}
+nav a:hover{background:var(--sea-soft)}
+nav a.active,nav a.active:hover{background:var(--sun);color:#fff}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+.hero h1{font-size:clamp(28px,4.6vw,42px);line-height:1.5;margin:0 0 12px;font-weight:700}
+.hero .sub{color:var(--sea);font-size:clamp(16px,2.2vw,20px);font-weight:700;margin:0 0 24px}
+.hero .name{font-size:18px;margin:0 0 28px}
+.hero img{width:100%;max-width:340px;justify-self:center;border-radius:var(--radius);box-shadow:0 10px 30px rgba(0,0,0,.08);position:sticky;top:90px}
+.me{border-top:1px solid var(--line);padding-top:20px;margin:8px 0 24px}
+.me-name{font-size:22px;font-weight:700;margin:0}
+.en-name{font-size:.62em;letter-spacing:.12em;color:var(--sub);font-weight:700;margin-left:.4em}
+.me-h{font-weight:700;margin:20px 0 0}
+.doors{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.door{display:block;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.door small{display:block;color:var(--sub);font-size:12px;line-height:1.5}
+.door:hover{border-color:var(--sea)}
+.door.field{padding:18px 16px;font-size:18px;font-weight:700;color:#fff;border:0}
+.door.field small{color:#fff;opacity:.92;font-weight:400;margin-top:2px}
+.door.w{background:var(--sea)}
+.door.l{background:var(--sun)}
+.door.field:hover{filter:brightness(1.06)}
+.hero .harmony{font-size:13px;letter-spacing:.12em;color:var(--sub);font-weight:700;margin:0 0 6px}
+.hero .intro{margin:0 0 24px;font-size:15px}
+.label.life{color:#b8601f}
+
+/* sections */
+section{padding:64px 0;border-top:1px solid var(--line)}
+section:nth-of-type(even){background:var(--paper)}
+.label{display:inline-block;font-size:12px;letter-spacing:.15em;color:var(--sea);font-weight:700;margin-bottom:4px}
+h2{font-size:26px;margin:0 0 24px;line-height:1.5}
+#work h2,#life h2{font-size:30px;letter-spacing:.06em;color:var(--sea);margin-bottom:12px}
+#life h2{color:#b8601f}
+h3{font-size:18px;margin:0 0 6px}
+.lead{font-size:18px;font-weight:700;line-height:1.8}
+.two{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:start}
+.two img{width:100%;max-width:340px;border-radius:var(--radius)}
+ul.list{padding:0;margin:8px 0 0;list-style:none}
+ul.list li{padding:8px 0 8px 22px;border-bottom:1px dashed var(--line);position:relative}
+ul.list li::before{content:"";position:absolute;left:4px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--sun)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+section:nth-of-type(odd) .card{background:var(--paper)}
+.card p{margin:0 0 10px;color:var(--sub);font-size:15px}
+.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;margin-bottom:12px;font-weight:700}
+.tag.work{background:var(--sea-soft);color:var(--sea)}
+.tag.life{background:var(--sun-soft);color:#b8601f}
+.field-concept{margin:20px 0 24px;font-size:15px}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:1px 12px;border-radius:999px;margin:0 4px;color:#fff}
+.pill.sun{background:var(--sun)}
+.dom{border-top:6px solid var(--c);display:flex;flex-direction:column}
+.dom.org{--c:#3a9ad9}.dom.mind{--c:#6fae3c}.dom.body{--c:var(--sun)}
+.dom .en{margin:0;color:var(--c);font-weight:700;font-size:13px;letter-spacing:.08em}
+.dom h3{font-size:24px;color:var(--c);margin:0}
+.dom .what{color:var(--ink);font-weight:700;font-size:15px;margin:4px 0 10px}
+.dom.body .en,.dom.body h3{color:#c76a22}
+.dom a{margin-top:auto}
+.dom .tag{align-self:flex-start}
+.btn{display:inline-block;text-decoration:none;background:var(--sea);color:#fff;padding:10px 20px;border-radius:999px;font-size:15px;font-weight:700}
+.btn.sun{background:var(--sun)}
+.btn.ghost{background:transparent;color:var(--sea);border:1.5px solid var(--sea)}
+.btn.off{background:#bbb;cursor:default}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.small{font-size:13px;color:var(--sub)}
+
+/* radio */
+#radio{background:var(--sun-soft)}
+.radio-head{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;margin-bottom:36px}
+.radio-head img{width:100%;max-width:360px;justify-self:center;border-radius:var(--radius)}
+.catch{font-size:20px;font-weight:700;color:#b8601f;margin:0 0 12px}
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 8px}
+.video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.invite{margin-top:36px;background:var(--paper);border:2px solid var(--sun);border-radius:var(--radius);padding:28px}
+.invite h3{font-size:22px;color:#b8601f}
+
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.links a{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.links a small{display:block;color:var(--sub);font-size:12px}
+.links a:hover{border-color:var(--sea)}
+
+footer{padding:32px 0;text-align:center;color:var(--sub);font-size:13px;border-top:1px solid var(--line)}
+
+@media (max-width:720px){
+  .hero .wrap,.two,.radio-head{grid-template-columns:1fr}
+  .hero img{max-width:260px;margin:0 auto;position:static;grid-row:1}
+  .two img{max-width:260px;margin:0 auto}
+  .radio-head img{max-width:280px;margin:0 auto}
+  .videos{grid-template-columns:1fr}
+  nav a{font-size:13px;padding:4px 8px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">河野信之 <span class="en-name">KOHNO NOBUYUKI</span></a>
+    <nav>
+      <a href="#work">WORK FIELD</a>
+      <a href="#life">LIFE FIELD</a>
+      <a href="#news">お知らせ</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- 1. トップ＋プロフィール -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="harmony">WORK LIFE HARMONY to HAPPY SPIRAL</p>
+      <h1>“らしさ”と“可能性”を<br>育む</h1>
+      <p class="sub">こころ・身体・組織の健康サポート</p>
+      <p class="intro">人も組織も、それぞれにある“らしさ”や可能性を、イキイキと発揮できる社会づくりをめざして、「こころと身体、組織の健康」づくりを中心に活動しています。このサイトでは、ビジネスで、ときにはビジネスを離れて、みなさまとつながれるよう、私の活動フィールドをご紹介しています。</p>
+      <div class="me">
+        <p class="me-name">河野信之 <span class="en-name">KOHNO NOBUYUKI</span></p>
+        <p class="small" style="margin:0 0 14px">株式会社プレイバック・シアター研究所 副所長</p>
+        <p class="me-h" style="margin-top:8px">WORK＆LIFE</p>
+        <ul class="list">
+          <li>人材育成・組織開発・コンディショニング</li>
+          <li>ラジオ放送局ゆめのたね ラジオパーソナリティ</li>
+          <li>NPO法人ジコサポ日本 沖縄支部 支部長</li>
+          <li>311ジコサポ映画祭 沖縄エリア ディレクター</li>
+        </ul>
+      </div>
+      <div class="doors">
+        <a class="door field w" href="#work">WORK FIELD<small>組織・心・身体の健康づくり</small></a>
+        <a class="door field l" href="#life">LIFE FIELD<small>ラジオ・映画祭・ジコサポ</small></a>
+      </div>
+    </div>
+    <img class="me-photo" src="images/nobu-profile.jpg" alt="スーツ姿の河野信之 KOHNO NOBUYUKI" width="600" height="900">
+  </div>
+</div>
+
+<!-- 4. WORK -->
+<section id="work">
+  <div class="wrap">
+    <h2>WORK FIELD</h2>
+    <p>株式会社プレイバック・シアター研究所で、企業研修・人材育成、組織開発および人材開発コンサルティング、ストレスチェックのサポートを行っています。</p>
+    <p class="field-concept"><span class="pill sun">ら・し・さ</span>と<span class="pill sun">Wellness &amp; Wellbeing</span>を大切に、組織・心・身体の3つの領域からお手伝いしています。</p>
+    <div class="cards domains">
+      <div class="card dom org">
+        <p class="en">Organization</p>
+        <h3>組織</h3>
+        <p class="what">組織開発・人財育成をお手伝い</p>
+        <p>組織の強みや可能性、それを支える一人ひとりの強みを引きだし、目指す組織をつくりたいときに。研修だけでなく、人材育成体系やOJTの仕組みづくりも含めて、組織の“こうありたい”をとことんお手伝いします。</p>
+        <a href="http://playbacktheatre.jp/" target="_blank" rel="noopener">プレイバック・シアター研究所のサイトへ</a>
+      </div>
+      <div class="card dom mind">
+        <p class="en">Mind</p>
+        <h3>心</h3>
+        <p class="what">よりよい自分づくりをお手伝い</p>
+        <p>自分らしさや可能性を見出したい、ストレスを上手に発散して力をイキイキと発揮したいときに。レジリエンスとメンタルタフネスの強化、ストレスチェックのサポートなどで、イキイキとした自分づくりをお手伝いします。</p>
+        <a href="http://playbacktheatre.jp/" target="_blank" rel="noopener">プレイバック・シアター研究所のサイトへ</a>
+      </div>
+      <div class="card dom body">
+        <p class="en">Body</p>
+        <h3>身体</h3>
+        <p class="what">身体のプロがお手伝い</p>
+        <p>人と組織がイキイキするには、身体のコンディションを整えることが実はいちばんの近道です。会社が経営する鍼灸整骨院「心身堂」で、身体のプロ（国家資格者）が一人ひとりに寄り添います。</p>
+        <a href="http://shinshin-do.com/" target="_blank" rel="noopener">心身堂のサイトへ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. LIFE -->
+<section id="life">
+  <div class="wrap">
+    <h2 class="life">LIFE FIELD</h2>
+    <p>仕事とハーモニーする「LIFE WORK」として取り組んでいる活動です。ビジネスにもつながりながら、“らしさ”や可能性をイキイキと発揮・表現できる場です。</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag life">個人</span>
+        <h3>ラジオ放送局ゆめのたね ラジオパーソナリティ</h3>
+        <p>ゆんたくプレイバック・シアターおーきなわ</p>
+        <a href="https://www.yumenotane.jp/yuntaku-playbacktheater" target="_blank" rel="noopener">番組ページへ</a><br>
+        <a href="#radio">番組の紹介と出演のご案内へ</a>
+      </div>
+      <div class="card">
+        <span class="tag life">個人</span>
+        <h3>311ジコサポ映画祭 沖縄エリア ディレクター</h3>
+        <a href="https://www.allwinmedia.net/jikosapofilmfestival" target="_blank" rel="noopener">311ジコサポ映画祭のサイトへ</a>
+      </div>
+      <div class="card">
+        <span class="tag life">個人</span>
+        <h3>ジコサポ日本 沖縄支部 支部長</h3>
+        <p>NPO法人交通事故と労災をサポートする会 日本</p>
+        <a href="https://www.jikosapo.org/" target="_blank" rel="noopener">ジコサポ日本のサイトへ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFE内：ラジオ -->
+<section id="radio">
+  <div class="wrap">
+    <div class="radio-head">
+      <div>
+        <span class="label life">LIFE FIELD ｜ RADIO</span>
+        <h2>ゆんたくプレイバック・シアターおーきなわ</h2>
+        <p class="catch">言葉で伝え、声で表現。おもいを“ゆんたく”。</p>
+        <p>ラジオ放送局「ゆめのたね」で、パーソナリティを務めている番組です。毎回ゲストをお迎えし、大切にしていること、挑戦したいこと、夢についてゆんたくし、番組は10年目を迎えています。</p>
+        <p class="small">放送：ゆめのたね ブルーチャンネル　毎週日曜日 12:00〜12:30</p>
+        <div class="btns">
+          <a class="btn sun" href="https://www.yumenotane.jp/yuntaku-playbacktheater" target="_blank" rel="noopener">番組ページ</a>
+          <a class="btn ghost" href="https://stand.fm/channels/5fd99bb53147b7f1380888da" target="_blank" rel="noopener">過去の放送を聴く（stand.fm）</a>
+          <a class="btn ghost" href="https://www.facebook.com/yuntakuplayback/" target="_blank" rel="noopener">番組のFacebook</a>
+        </div>
+      </div>
+      <img src="images/nobu-radio.jpg" alt="ラジオで話す河野信之 KOHNO NOBUYUKI" width="739" height="740" loading="lazy">
+    </div>
+
+    <h3>最近の放送回</h3>
+    <div class="videos">
+      <div class="video"><iframe src="https://www.youtube.com/embed/vUelOXe9ZYk" title="放送回の動画" loading="lazy" allowfullscreen></iframe></div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/Hkn1P0e2FGA" title="放送回の動画" loading="lazy" allowfullscreen></iframe></div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/5M0c0COIMJ8" title="放送回の動画" loading="lazy" allowfullscreen></iframe></div>
+    </div>
+    <p class="small">ほかの回は <a href="https://www.youtube.com/@worklifenobu1170" target="_blank" rel="noopener">YouTube</a> と <a href="https://stand.fm/channels/5fd99bb53147b7f1380888da" target="_blank" rel="noopener">stand.fm</a> でどうぞ。</p>
+
+    <div class="invite">
+      <h3>番組に興味のある方</h3>
+      <p>あなたの夢や挑戦、大切にしている想いを、言葉にして、声で届けてみたい方、番組を応援したい方はお問い合わせください。</p>
+      <div class="btns"><a class="btn sun" href="#contact">番組についてのお問い合わせ</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. お知らせ -->
+<section id="news">
+  <div class="wrap">
+    <span class="label">NEWS</span>
+    <h2>お知らせ・発信</h2>
+    <p>最新のお知らせはFacebookで発信しています。</p>
+    <div class="links">
+      <a href="https://www.facebook.com/nobuyuki.kohno" target="_blank" rel="noopener">Facebook<small>河野信之</small></a>
+      <a href="https://www.facebook.com/yuntakuplayback/" target="_blank" rel="noopener">Facebook<small>ゆんたくプレイバック・シアター</small></a>
+      <a href="https://www.instagram.com/ryukyu_worklife/" target="_blank" rel="noopener">Instagram<small>ryukyu_worklife</small></a>
+      <a href="https://note.com/nobu_k" target="_blank" rel="noopener">note<small>文章</small></a>
+      <a href="https://www.youtube.com/@worklifenobu1170" target="_blank" rel="noopener">YouTube<small>動画</small></a>
+      <a href="https://stand.fm/channels/5fd99bb53147b7f1380888da" target="_blank" rel="noopener">stand.fm<small>音声</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. お問い合わせ -->
+<section id="contact">
+  <div class="wrap">
+    <span class="label">CONTACT</span>
+    <h2>お問い合わせ</h2>
+    <p>ラジオへのお問い合わせ、ご相談はこちらからどうぞ。</p>
+    <div class="btns">
+      <span class="btn off">お問い合わせフォーム（準備中）</span>
+    </div>
+    <p class="small" style="margin-top:16px">研修のご依頼は、<a href="http://playbacktheatre.jp/" target="_blank" rel="noopener">株式会社プレイバック・シアター研究所</a>へお願いします。</p>
+  </div>
+</section>
+
+<footer>© 河野信之 KOHNO NOBUYUKI</footer>
+
+<script>
+{
+  const links=[...document.querySelectorAll('nav a')];
+  const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  const mark=()=>{
+    const y=window.scrollY+120;
+    let cur=-1;
+    secs.forEach((s,i)=>{if(s&&s.offsetTop<=y)cur=i});
+    if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=secs.length-1;
+    links.forEach((a,i)=>a.classList.toggle('active',i===cur));
+  };
+  window.addEventListener('scroll',mark,{passive:true});
+  window.addEventListener('hashchange',mark);
+  mark();
+}
+</script>
+
+</body>
+</html>
